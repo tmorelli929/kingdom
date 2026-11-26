@@ -1,0 +1,24 @@
+{
+  "_note": "FICTIONAL sample business used only as a portfolio example. Name, phone and reviews are made up and must never be presented as a real client.",
+  "name": "Hartwell Exterior Cleaning",
+  "slug": "sample-exterior-cleaning",
+  "trade": "Pressure Washing",
+  "town": "Garner",
+  "phone": "(919) 555-0142",
+  "palette": "slate",
+  "headline": "Your house, driveway and deck, clean again by Friday.",
+  "tagline": "Soft washing and pressure washing for homes in Garner, Clayton and South Raleigh. Free quotes by text, usually within the hour.",
+  "trust": ["Licensed & insured", "Owner on every job", "Soft wash safe for siding & roofs", "Free quotes"],
+  "services": [
+    { "name": "House soft wash", "blurb": "Low-pressure wash that removes mildew and algae from vinyl, brick and Hardie siding without damage." },
+    { "name": "Driveways & sidewalks", "blurb": "Surface cleaner on concrete to lift oil, red clay and black streaks evenly, no zebra stripes." },
+    { "name": "Decks & fences", "blurb": "Gentle cleaning that brightens wood and gets it ready for stain or sealer." },
+    { "name": "Roof & gutter brightening", "blurb": "Black streak removal on shingles and gutter face cleaning for curb appeal." }
+  ],
+  "reviews": [
+    { "text": "Sample review. Real client sites only show real reviews, copied with permission from Google or Facebook.", "author": "Example customer", "source": "Google" }
+  ],
+  "about": "Sample about text. On a real site this is two or three sentences in the owner's own words: who they are, how long they've done this, and why customers call them back.",
+  "areas": ["Garner", "Clayton", "South Raleigh", "Fuquay-Varina"],
+  "hours": "Mon–Sat, 7am–7pm"
+}

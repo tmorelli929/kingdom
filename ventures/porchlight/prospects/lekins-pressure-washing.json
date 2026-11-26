@@ -1,0 +1,22 @@
+{
+  "_status": "PREVIEW ONLY. Built from the business's public Thumbtack listing. Phone is a placeholder until Thomas looks it up on Google Maps. Do not publish.",
+  "name": "Lekins Pressure Washing",
+  "slug": "lekins-pressure-washing",
+  "trade": "Pressure Washing",
+  "town": "Raleigh",
+  "phone": "(919) 000-0000",
+  "palette": "navy",
+  "headline": "Pressure washing in Raleigh: houses, decks, driveways and gutters.",
+  "tagline": "Locally owned since 2020, with over 10 years of hands-on experience. Residential and commercial. Free quotes.",
+  "trust": ["Licensed & insured", "Locally owned", "Residential & commercial", "Free quotes"],
+  "services": [
+    { "name": "House washing & soft wash", "blurb": "Siding and brick cleaned of dirt, mildew and algae, using soft wash where the surface needs it." },
+    { "name": "Decks & porches", "blurb": "Wood and composite decks and porches cleaned and brightened." },
+    { "name": "Gutter cleaning", "blurb": "Gutters cleared out so water drains the way it should." },
+    { "name": "Driveways & walkways", "blurb": "Concrete and pavers cleaned of stains, clay and buildup." },
+    { "name": "Junk removal & moving help", "blurb": "Haul-away and moving help when you're clearing out a space." }
+  ],
+  "about": "Lekins Pressure Washing is a locally owned Raleigh business founded in 2020, with over 10 years of experience behind it. We're licensed and insured and work on homes and commercial properties across the Triangle.",
+  "areas": ["Raleigh", "Garner", "Cary", "Knightdale", "Wake Forest"],
+  "_todo": "Confirm service areas, add 2-3 real reviews from their Google or Thumbtack page with first name + initial, add real phone."
+}
